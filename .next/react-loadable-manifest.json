@@ -40,17 +40,17 @@
   "lib/finance/receipt-pdf.ts -> jspdf": {
     "id": 18831,
     "files": [
-      "static/chunks/280273a7.5f407ef022d0ddd7.js",
-      "static/chunks/164f4fb6.3c12e67214310afd.js",
-      "static/chunks/4233.b1a6b5891557d2d4.js"
+      "static/chunks/164f4fb6-3c12e67214310afd.js",
+      "static/chunks/280273a7-5f407ef022d0ddd7.js",
+      "static/chunks/4233-b1a6b5891557d2d4.js"
     ]
   },
   "lib/finance/voucher-pdf.ts -> jspdf": {
     "id": 18831,
     "files": [
-      "static/chunks/280273a7.5f407ef022d0ddd7.js",
-      "static/chunks/164f4fb6.3c12e67214310afd.js",
-      "static/chunks/4233.b1a6b5891557d2d4.js"
+      "static/chunks/164f4fb6-3c12e67214310afd.js",
+      "static/chunks/280273a7-5f407ef022d0ddd7.js",
+      "static/chunks/4233-b1a6b5891557d2d4.js"
     ]
   },
   "lib/finance/voucher-pdf.ts -> qrcode": {

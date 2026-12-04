@@ -1508,6 +1508,12 @@
       "namedRegex": "^/commerce/encomendas(?:/)?$"
     },
     {
+      "page": "/commerce/etiquetas",
+      "regex": "^/commerce/etiquetas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/commerce/etiquetas(?:/)?$"
+    },
+    {
       "page": "/commerce/financeiro",
       "regex": "^/commerce/financeiro(?:/)?$",
       "routeKeys": {},
