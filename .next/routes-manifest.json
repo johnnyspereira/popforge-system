@@ -637,6 +637,14 @@
       "namedRegex": "^/profissionais/(?<nxtPprofessional>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/rastreio/[id]",
+      "regex": "^/rastreio/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/rastreio/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
       "page": "/refer/[code]",
       "regex": "^/refer/([^/]+?)(?:/)?$",
       "routeKeys": {
