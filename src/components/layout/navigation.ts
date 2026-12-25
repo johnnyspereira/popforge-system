@@ -67,6 +67,7 @@ export const navItems: NavItem[] = [
     newBadge: { key: 'commerce-core', ...TODAY_NEW_BADGE },
   },
   { href: '/commerce/oficina', labelKey: 'workshop', icon: Wrench },
+  { href: '/commerce/operacoes', labelKey: 'operations', icon: ShoppingCart },
   { href: '/commerce/produtos', labelKey: 'catalog', icon: Package },
   { href: '/commerce/colecoes', labelKey: 'collections', icon: Package },
   { href: '/commerce/encomendas', labelKey: 'orders', icon: ShoppingCart },
