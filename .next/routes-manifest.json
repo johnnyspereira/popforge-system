@@ -1546,6 +1546,12 @@
       "namedRegex": "^/commerce/oficina(?:/)?$"
     },
     {
+      "page": "/commerce/operacoes",
+      "regex": "^/commerce/operacoes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/commerce/operacoes(?:/)?$"
+    },
+    {
       "page": "/commerce/orcamentos",
       "regex": "^/commerce/orcamentos(?:/)?$",
       "routeKeys": {},
