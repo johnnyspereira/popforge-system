@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { BellRing, Factory, PackageCheck, Plus, Search, Truck, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { orderReference } from '@/lib/commerce/order-reference';
+import { ShippingLabelGenerator } from '@/components/commerce/shipping-label-generator';
 type Order={id:string;order_number:number;status:string;payment_status:string;total:string|number;customer_name?:string|null;customer_email?:string|null;customer_phone?:string|null;created_at:string;tracking_code?:string|null;delivery_method?:string|null;delivery_status?:string;estimated_dispatch_at?:string|null};
 type Detail={order:Order;items:Array<{id:string;product_name:string;sku?:string|null;quantity:number;line_total:string|number}>;history:Array<{id:string;event_type:string;new_value?:string|null;notes?:string|null;created_at:string}>;jobs:Array<{id:string;status:string;product_name?:string|null;assigned_printer?:string|null;printer_name?:string|null;printer_progress_percent?:string|null}>};
 const money=(v:string|number)=>new Intl.NumberFormat('pt-PT',{style:'currency',currency:'EUR'}).format(Number(v||0)); const date=(v?:string|null)=>v?new Intl.DateTimeFormat('pt-PT',{dateStyle:'medium',timeStyle:'short'}).format(new Date(v)):'—';
